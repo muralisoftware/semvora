@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F4EFE5;
+    color: #211C18;
+  }
+
+  body {
+    background-color: #F4EFE5;
+    color: #211C18;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #C6A15B;
+    color: #211C18;
+  }
+}
+
+.hairline-border {
+  border-color: rgba(56, 35, 25, 0.14);
+}
